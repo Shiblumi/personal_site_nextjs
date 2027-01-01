@@ -1,6 +1,6 @@
 'use client';
 
-import { useRef } from 'react';
+import { useRef, useState, useEffect } from 'react';
 import { motion, useInView } from 'framer-motion';
 import styles from './Footer.module.css';
 import Image from 'next/image';
@@ -11,6 +11,13 @@ export default function Footer() {
 		once: false,
 		amount: 0.75,
 	});
+
+	// So I don't have to update copyright year every 365.25 days
+	const [year, setYear] = useState(null);
+
+	useEffect(() => {
+		setYear(new Date().getFullYear());
+	}, []);
 
 	// Container animation variants
 	const containerVariants = {
@@ -114,7 +121,7 @@ export default function Footer() {
 				Resume
 			</motion.a>
 
-			<motion.span>© 2026 Dirk Wilson</motion.span>
+			<motion.span>© {year} Dirk Wilson</motion.span>
 		</motion.footer>
 	);
 }
