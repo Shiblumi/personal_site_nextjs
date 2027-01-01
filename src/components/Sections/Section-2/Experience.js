@@ -56,14 +56,19 @@ export default function Experience(props) {
 						I began my journey as a university student participating in
 						hackathons in teams of friends. Since then, I've had the
 						opportunity to work on collaborative teams at companies such as
-						SyncQ and C3 AI. At SyncQ, I developed new features and expanded
-						integrations between CRM and accounting platforms while working
-						directly with clients to understand their workflows and translate
-						business requirements into technical solutions. At C3 AI, I
-						contributed within their enterprise-level AI platform by evaluating
-						core tools and overall platform reliability while building new
-						features within their applications, deepening my
-						understanding of large-scale systems and thoughtful platform design.
+						SyncQ and C3 AI.
+					</p>
+					<p style={{ textIndent: '1em', marginTop: '1em' }}>
+						Today, I'm on a team at C3 AI building new tools for the U.S. Marine Corps 
+						on our enterprise AI platform. Being a forward deployed engineer, I take
+						their ever-changing operational needs and convert them into software solutions
+						that guide their decisions across the entire USMC personnel.
+					</p>
+					<p style={{ textIndent: '1em', marginTop: '1em' }}>
+						Prior to C3 AI, I worked at SyncQ, where I developed new features and expanded integrations
+						between CRM and accounting platforms. I worked directly with
+						clients to understand their workflows and translate business
+						requirements into technical solutions.
 					</p>
 				</div>
 			</TextBox>
