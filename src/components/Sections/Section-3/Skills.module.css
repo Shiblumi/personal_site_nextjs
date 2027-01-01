@@ -9,7 +9,7 @@
 	height: 100%;
 	margin: 0 auto;
 	padding: 200px 64px 10vh 64px;
-	gap: clamp(24px, 6vh, 75px);
+	gap: 100px;
 
 	/* GPU acceleration */
 	transform: translateZ(0);
@@ -19,7 +19,7 @@
 .skills-showcase {
 	display: flex;
 	column-gap: 50px;
-	row-gap: clamp(64px, 6vh, 100px);
+	row-gap: clamp(80px, 6vh, 100px);
 	flex-direction: row;
 	flex-wrap: wrap;
 	max-width: 1200px;
@@ -35,8 +35,13 @@
 	.skills-page-container {
 		flex-direction: column-reverse;
 		padding: 16vh 3vw 8vh 3vw;
-		gap: clamp(24px, 5vh, 64px);
+		gap: 80px;
 	}
+
+	.skills-page-container > .text-box {
+		max-width: 800px !important;
+	}
+	
 }
 
 @media (max-width: 800px) {
@@ -47,7 +52,7 @@
 
 	.skills-showcase {
 		column-gap: clamp(30px, 5vw, 40px);
-		row-gap: clamp(50px, 8vw, 60px);
+		row-gap: 55px;
 	}
 }
 
@@ -56,16 +61,16 @@
 		padding: 100px 2vw 4vh 2vw;
 		gap: clamp(10px, 3vh, 60px);
 	}
-	.skills-showcase {
-		column-gap: clamp(30px, 10vw, 40px);
-		row-gap: 50px;
+
+	.skills-page-container > .text-box {
+		width: 100%;
 	}
 }
 
 @media (max-height: 800px) and (max-width: 800px) {
 	.skills-page-container {
-		padding: 100px 2vw 4vh 2vw;
-		gap: clamp(10px, 3vh, 60px);
+		padding: 125px 2vw 4vh 2vw;
+		gap: clamp(10px, 4vh, 60px);
 	}
 }
 

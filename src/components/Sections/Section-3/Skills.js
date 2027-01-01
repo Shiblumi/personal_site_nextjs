@@ -28,6 +28,7 @@ export default function Skills() {
 					flexDirection: 'column',
 					padding: '0px',
 				}}
+				className={styles['text-box']}
 				opacity={0.25}
 				delay='0.3'
 			>
@@ -59,11 +60,14 @@ export default function Skills() {
 					<p style={{ textIndent: '1em' }}>
 						Over time, I’ve built up a skill set that lets me move fluidly
 						between design and engineering, striving to be a jack of all trades
-						across the development stack. On the frontend, I enjoy working with
+						across the development stack.
+					</p>
+					<p style={{ textIndent: '1em', marginTop: '1em' }}>
+						On the frontend, I enjoy working with
 						React and animation libraries to create interfaces that feel alive,
-						while I focus on building APIs and managing data flow with backend
+						while focusing on building APIs and managing data flow with backend
 						frameworks. C++ and Python have given me a strong foundation for
-						tackling complex problems, and I leverage creative tools like Spline3D and
+						tackling complex problems, while leveraging creative tools like Spline3D and
 						emerging AI frameworks to expand the possibilities of a project.
 					</p>
 				</div>

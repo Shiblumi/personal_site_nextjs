@@ -65,6 +65,7 @@
 		scroll-behavior: smooth;
 		scrollbar-color: rgba(var(--secondary-rgb), 0.3) transparent;
 		scrollbar-width: none;
+		padding-right: 100px;
 	}
 	.exp-bar-wrapper {
 		width: 100%;
