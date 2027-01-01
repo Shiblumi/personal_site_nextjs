@@ -120,7 +120,7 @@
 	}
 	.text-container {
 		padding: 0.5em 1em;
-		font-size: clamp(0.8em, 0.95vw, 1em);
+		font-size: clamp(0.8em, 0.90vw, 1em);
 		line-height: clamp(1.1em, 1.2vh, 1.2em);
 	}
 	.text-container > strong:first-child {

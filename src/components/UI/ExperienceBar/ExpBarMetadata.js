@@ -99,7 +99,7 @@ const ExpBarContent = [
             year: 2026
         },
         lineDirection: 'up',
-        textDirection: 'left',
+        textDirection: 'right',
     },
     {
         title: 'Company: C3 AI',
