@@ -87,12 +87,12 @@ export default function Skills() {
 					delay='0.6'
 					isInView={isInView}
 				/>
-				<SkillsBox
+				{/* <SkillsBox
 					title='Soon...'
 					logos={learningSkills}
 					delay='0.75'
 					isInView={isInView}
-				/>
+				/> */}
 			</div>
 		</div>
 	);

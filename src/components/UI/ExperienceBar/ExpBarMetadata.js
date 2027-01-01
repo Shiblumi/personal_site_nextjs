@@ -47,14 +47,14 @@ const ExpBarContent = [
             year: 2024
         },
         dateEnd: {
-            month: 'Present',
-            year: ''
+            month: 'Jul',
+            year: 2026
         },
         lineDirection: 'up',
         textDirection: 'right',
     },
     {
-        title: 'Graduate: UC Santa Cruz',
+        title: 'UC Santa Cruz',
         description: 'B.S. Computer Science',
         dateStart: {
             month: 'Dec',
@@ -89,7 +89,7 @@ const ExpBarContent = [
     },
     {
         title: 'Company: C3 AI',
-        description: 'Contractor',
+        description: 'Software Design Engineer',
         dateStart: {
             month: 'Jan',
             year: 2026
@@ -99,6 +99,20 @@ const ExpBarContent = [
             year: 2026
         },
         lineDirection: 'up',
+        textDirection: 'left',
+    },
+    {
+        title: 'Company: C3 AI',
+        description: 'AI/ML Software Engineer',
+        dateStart: {
+            month: 'Jul',
+            year: 2026
+        },
+        dateEnd: {
+            month: 'Present',
+            year: ''
+        },
+        lineDirection: 'down',
         textDirection: 'left',
     }
 ];
