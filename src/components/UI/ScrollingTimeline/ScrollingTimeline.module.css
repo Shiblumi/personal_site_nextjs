@@ -1,6 +1,6 @@
 .section-timeline-wrapper {
 	display: flex;
-	z-index: 1000;
+	z-index: 5;
 	position: fixed;
 	top: 50%;
 	left: 38px;

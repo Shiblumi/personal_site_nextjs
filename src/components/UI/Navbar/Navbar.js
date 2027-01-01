@@ -203,55 +203,57 @@ export default function Navbar() {
 	});
 
 	return (
-		<nav className={`${styles['navbar']}`}>
-			<div className={styles['navbar-content']}>
-				<Link
-					href='#home'
-					className={`${styles['navbar-logo-text']} full-dropshadow`}
-					onClick={handleLinkClick}
-				>
-					DIWI
-				</Link>
+		<>
+			<nav className={`${styles['navbar']}`}>
+				<div className={styles['navbar-content']}>
+					<Link
+						href='#home'
+						className={`${styles['navbar-logo-text']} full-dropshadow`}
+						onClick={handleLinkClick}
+					>
+						DIWI
+					</Link>
 
-				{/* Desktop Navbar */}
-				<div className={`${styles['navbar-link-container']}`}>
-					{navLinks.map((link) => (
-						<NavbarLink key={link.section} link={link} />
-					))}
-					<div className={styles['navbar-divider']} />
-					<div style={{marginLeft: '9px'}}>
-						<ToggleSwitch onToggle={handleUIToggle} thumbText='ui' />
+					{/* Desktop Navbar */}
+					<div className={`${styles['navbar-link-container']}`}>
+						{navLinks.map((link) => (
+							<NavbarLink key={link.section} link={link} />
+						))}
+						<div className={styles['navbar-divider']} />
+						<div style={{ marginLeft: '9px' }}>
+							<ToggleSwitch onToggle={handleUIToggle} thumbText='ui' />
+						</div>
 					</div>
-				</div>
 
-				{/* Hamburger Menu */}
-				<motion.button
-					className={styles['hamburger']}
-					onClick={() => setIsMenuOpen(!isMenuOpen)}
-					aria-label='Toggle navigation menu'
-					aria-expanded={isMenuOpen}
-					whileTap={{ scale: 0.95 }}
-				>
-					<motion.span
-						variants={topLineVariants}
-						initial='closed'
-						animate={isMenuOpen ? 'open' : 'closed'}
-						className={styles['hamburger-line']}
-					/>
-					<motion.span
-						variants={middleLineVariants}
-						initial='closed'
-						animate={isMenuOpen ? 'open' : 'closed'}
-						className={styles['hamburger-line']}
-					/>
-					<motion.span
-						variants={bottomLineVariants}
-						initial='closed'
-						animate={isMenuOpen ? 'open' : 'closed'}
-						className={styles['hamburger-line']}
-					/>
-				</motion.button>
-			</div>
+					{/* Hamburger Menu */}
+					<motion.button
+						className={styles['hamburger']}
+						onClick={() => setIsMenuOpen(!isMenuOpen)}
+						aria-label='Toggle navigation menu'
+						aria-expanded={isMenuOpen}
+						whileTap={{ scale: 0.95 }}
+					>
+						<motion.span
+							variants={topLineVariants}
+							initial='closed'
+							animate={isMenuOpen ? 'open' : 'closed'}
+							className={styles['hamburger-line']}
+						/>
+						<motion.span
+							variants={middleLineVariants}
+							initial='closed'
+							animate={isMenuOpen ? 'open' : 'closed'}
+							className={styles['hamburger-line']}
+						/>
+						<motion.span
+							variants={bottomLineVariants}
+							initial='closed'
+							animate={isMenuOpen ? 'open' : 'closed'}
+							className={styles['hamburger-line']}
+						/>
+					</motion.button>
+				</div>
+			</nav>
 
 			{/* Mobile Menu Overlay */}
 			<AnimatePresence mode='wait'>
@@ -294,6 +296,6 @@ export default function Navbar() {
 					</motion.div>
 				)}
 			</AnimatePresence>
-		</nav>
+		</>
 	);
 }
