@@ -31,6 +31,8 @@ export default function BackgroundVideo() {
 	const [playingVideo, setPlayingVideo] = useState(null);
 	const [activeImage, setActiveImage] = useState(1);
 	const isMobile = useInitialViewport();
+	const isSafari = typeof navigator !== 'undefined' && /^((?!chrome|android).)*safari/i.test(navigator.userAgent);
+	console.log(`isSafari: ${isSafari}`)
 
 	// Set background video/image to currently viewed section.
 	useEffect(() => {
@@ -68,46 +70,46 @@ export default function BackgroundVideo() {
 		<div className={styles['fullscreen-video-container']}>
 			{isMobile
 				? // Render images for mobile.
-					videoNumbers.map((imageNum, index) => (
-						<Image
-							className={`${styles['fullscreen-image']} ${
-								activeImage === imageNum ? styles['visible'] : ''
+				videoNumbers.map((imageNum, index) => (
+					<Image
+						className={`${styles['fullscreen-image']} ${activeImage === imageNum ? styles['visible'] : ''
 							}`}
-							key={`stills-BG${imageNum}`}
-							src={backgroundImages[index]}
-							alt={`Background ${imageNum}`}
-							fill
-							sizes='100vw'
-							quality={95}
-							priority={imageNum === 1}
-							loading={imageNum === 1 ? 'eager' : 'lazy'}
-							placeholder='blur'
-							style={{ objectFit: 'cover' }}
-						/>
-					))
+						key={`stills-BG${imageNum}`}
+						src={backgroundImages[index]}
+						alt={`Background ${imageNum}`}
+						fill
+						sizes='100vw'
+						quality={95}
+						priority={imageNum === 1}
+						loading={imageNum === 1 ? 'eager' : 'lazy'}
+						placeholder='blur'
+						style={{ objectFit: 'cover' }}
+					/>
+				))
 				: // Render videos for desktop.
-					videoNumbers.map((videoNum, index) => (
-						<video
-							className={`${styles['fullscreen-video']} ${
-								playingVideo === videoNum ? styles['visible'] : ''
+				videoNumbers.map((videoNum, index) => (
+					<video
+						className={`${styles['fullscreen-video']} ${playingVideo === videoNum ? styles['visible'] : ''
 							}`}
-							key={`desktop-BG${videoNum}`}
-							ref={(e) => (videoRefs.current[index] = e)}
-							loop
-							muted
-							playsInline
-							preload='auto'
-						>
+						key={`desktop-BG${videoNum}`}
+						ref={(e) => (videoRefs.current[index] = e)}
+						loop
+						muted
+						playsInline
+						preload='auto'
+					>
+						{!isSafari && (
 							<source
 								src={`/backgrounds/desktop/BG${videoNum}.webm`}
 								type='video/webm; codecs=vp9'
 							/>
-							<source
-								src={`/backgrounds/desktop/BG${videoNum}.mp4`}
-								type='video/mp4; codecs=avc1.42E01E'
-							/>
-						</video>
-					))}
+						)}
+						<source
+							src={`/backgrounds/desktop/BG${videoNum}.mp4`}
+							type='video/mp4; codecs=avc1.42E01E'
+						/>
+					</video>
+				))}
 		</div>
 	);
 }
