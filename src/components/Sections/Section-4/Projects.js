@@ -122,7 +122,7 @@ export default function Projects() {
 						<motion.div
 							key={`tech-stack-${selectedProject.id}`}
 							initial='hidden'
-							animate='visible'
+							animate={isInView ? 'visible' : 'hidden'}
 							variants={{
 								hidden: {},
 								visible: {
